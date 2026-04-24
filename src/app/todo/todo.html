@@ -1,0 +1,10 @@
+<input type="text" placeholder="Enter task" [(ngModel)]="task" />
+<button (click)="addTask()">Add Task</button>
+
+<ul class="task-list">
+  @for (task of taskList; track $index) {
+    <li>
+      {{ task.task }}
+    </li>
+  }
+</ul>
